@@ -1,3 +1,3 @@
 [submodule "shared/print_submodule"]
 	path = shared/print_submodule
-	url = git@github.com:ngawang88/print_submodule.git
+	url = https://github.com/ngawang88/print_submodule.git
